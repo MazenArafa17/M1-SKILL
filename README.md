@@ -1,2 +1,2 @@
 # M1-SKILL
-ja, dat.
+<https://41044.hosts2.ma-cloud.nl/HTML/skill/>
